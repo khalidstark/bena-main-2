@@ -95,7 +95,7 @@ class _CreateTaskState extends State<CreateTask> {
         }
       }
     } catch (e) {
-      print('Error getting user language: $e');
+      debugPrint('Error getting user language: $e');
     }
   }
 

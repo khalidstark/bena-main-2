@@ -82,7 +82,7 @@ void _precacheTajawalFont(BuildContext context) {
         return hour * 60 + minute;
       }
     } catch (e) {
-      print('Error parsing time: $e');
+      debugPrint('Error parsing time: $e');
       return 0;
     }
   }
