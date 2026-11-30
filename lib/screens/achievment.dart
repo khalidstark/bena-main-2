@@ -41,7 +41,7 @@ class _AchievementScreenState extends State<AchievementScreen> {
         });
       }
     } catch (e) {
-      print("Error fetching language: $e");
+      debugPrint("Error fetching language: $e");
     }
   }
 
@@ -56,7 +56,7 @@ class _AchievementScreenState extends State<AchievementScreen> {
         return userDoc.data() as Map<String, dynamic>;
       }
     } catch (e) {
-      print("Error fetching user data: $e");
+      debugPrint("Error fetching user data: $e");
     }
     return null;
   }
@@ -75,7 +75,7 @@ class _AchievementScreenState extends State<AchievementScreen> {
       }
       return totalMinutes;
     } catch (e) {
-      print("Error fetching usage data: $e");
+      debugPrint("Error fetching usage data: $e");
       return 0;
     }
   }
@@ -101,12 +101,12 @@ class _AchievementScreenState extends State<AchievementScreen> {
           String dayOfWeek = DateFormat('EEEE').format(date);
           usageMap[dayOfWeek] = (doc.get('minutes') ?? 0).toInt();
         } catch (e) {
-          print('Error parsing usage data: $e');
+          debugPrint('Error parsing usage data: $e');
         }
       }
       return usageMap;
     } catch (e) {
-      print('Error fetching weekly usage: $e');
+      debugPrint('Error fetching weekly usage: $e');
       return {};
     }
   }
